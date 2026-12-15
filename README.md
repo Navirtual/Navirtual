@@ -1,16 +1,17 @@
-## Hi there 👋
+### Iván Araya — Full-Stack Software Engineer
 
-<!--
-**Navirtual/Navirtual** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Diseño y construyo sistemas web end-to-end con foco en arquitectura limpia, automatización de CI/CD y procesamiento de datos. Actualmente lidero el desarrollo técnico de **[@Ratiofy](https://github.com/Ratiofy)**.
 
-Here are some ideas to get you started:
+#### En qué estoy trabajando
+- **Backend & APIs:** Servicios de alto rendimiento en **Go** y pipelines de procesamiento de datos e IA en **Python** (ingesta y sincronización paralela de reportes financieros).
+- **Frontend & Producto:** Aplicaciones SPA y paneles administrativos en **React / TypeScript**, desplegados en **Cloudflare Workers**, con foco en rendimiento (preconnect, bundle analysis) y generación gráfica en Canvas 2D.
+- **Ingeniería & DevOps:** Flujos de integración continua paralelos en **GitHub Actions** (lint, build, test, vet) y estándares estrictos de calidad de código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Stack principal
+- **Lenguajes:** Go, Python, TypeScript, JavaScript
+- **Infraestructura & CI/CD:** GitHub Actions, Cloudflare Workers, Docker
+- **Prácticas:** Conventional Commits, arquitectura modular, automatización de pruebas y despliegue
+
+#### Contacto
+- **Email:** ivan.arayari@gmail.com
+- **LinkedIn:** [Tu enlace de LinkedIn]
