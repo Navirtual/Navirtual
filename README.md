@@ -1,6 +1,6 @@
 ### Iván Araya — Software Engineer & Tech Lead
 
-Ingeniero de software con más de 8 años de experiencia diseñando y liderando aplicaciones web escalables, desde la arquitectura backend hasta la experiencia de usuario. Actualmente trabajo en **Buk**.
+Ingeniero de software con más de 12 años de experiencia diseñando y liderando aplicaciones web escalables, desde la arquitectura backend hasta la experiencia de usuario. Actualmente trabajo en **Buk**.
 
 #### Foco técnico
 - **Ingeniería Agéntica & Productividad:** Integración pragmática de agentes de código y flujos asistidos por IA —aplicando prácticas como Spec-Driven Development (SDD) cuando aporta valor— para acelerar desarrollo, pruebas y revisión sin comprometer la arquitectura.
