@@ -9,4 +9,4 @@ Diseño y construyo sistemas web end-to-end con foco en arquitectura limpia, aut
 
 #### Contacto
 - **Email:** ivan.arayari@gmail.com
-- **LinkedIn:** [Tu enlace de LinkedIn]
+- **LinkedIn:** [Enlace](https://www.linkedin.com/in/navirtual/)
